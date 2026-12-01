@@ -24,67 +24,60 @@ Social Engineering attacks are the various cons used by the hackers to trick peo
 The command sudo setoolkit in the prompt gives menu with set prompt:
 ## OUTPUT
 
-![SET Menu](images/set_menu.png)
 
 
 The command sudo setoolkit in the prompt gives menu with set prompt. Select menu1 for Social Engineering Attacks:
 ## OUTPUT
 
-![Social Engineering Attacks](images/social_engineering_attacks.png)
+![Social Engineering Attacks](images/01_social_engineering_attacks.jpg)
 
 
 It displays the following menu and select 2 for Website Attack Vectors:
 ## OUTPUT
 
-![Website Attack Vectors](images/website_attack_vectors.png)
-
-
-The website Attack Vectors displays the following menu. In this menu3 for Credential Harvester Attack Method is selected:
-## OUTPUT
-
-![Credential Harvester Attack Method](images/credential_harvester_method.png)
+![Website Attack Vectors](images/02_website_attack_vectors.jpg)
 
 
 The Credential Harvester Attack Method displays the following menu. In this menu1 for Web Templates is selected:
 ## OUTPUT
 
-![Web Templates](images/web_templates.png)
+![Credential Harvester Attack Method](images/03_credential_harvester_method.jpg)
 
 
 It shows the following screen in which the ip address of the attacker need to be given which is the default value:
 ## OUTPUT
 
-![Attacker IP Address](images/attacker_ip_prompt.png)
+![Attacker IP Address](images/04_attacker_ip_prompt.jpg)
 
 
 It shows the following screen in which the option Google can be selected:
 ## OUTPUT
 
-![Select Google Template](images/select_google_template.png)
+![Select Google Template](images/05_select_google_template.jpg)
 
 
 SET starts my Kali Linux Webserver on port 80, with the fake Google account login page. The setup is done:
 ## OUTPUT
 
-![Webserver Started](images/webserver_started.png)
+![Webserver Started](images/06_webserver_started.jpg)
 
 
 In windows IE, on giving the url http://192.168.1.2 (use appropriate IP address), the fake Google page is displayed. The victim can enter the username and password
 ## OUTPUT
 
-![Fake Google Login Page](images/fake_google_login.png)
+![Fake Google Login Page](images/07_fake_google_login.png)
 
 
 SET logs the information regarding the Google credentials:
 ## OUTPUT
 
-![Captured Credentials](images/captured_credentials.png)
+![Captured Credentials](images/08_captured_credentials.jpg)
 
 
 SET logs the information in the xml file under /root/.set directory:
 ## OUTPUT
 
-![XML Report](images/xml_report.png)
+![XML Report](images/09_xml_report.jpg)
 
 
 ## RESULT:
